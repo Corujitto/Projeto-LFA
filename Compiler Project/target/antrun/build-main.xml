@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="maven-antrun-" default="main">
+  <target name="main">
+    <move file="C:\Users\gabri\Documents\VSCode Folder\Compiladores\Compiler Project\target/generated-sources/cup/com/github/josue2oliveira/ele/parser/parser.java" tofile="C:\Users\gabri\Documents\VSCode Folder\Compiladores\Compiler Project\target/generated-sources/cup/com/github/josue2oliveira/ele/parser/Parser.java" />
+    <replace file="C:\Users\gabri\Documents\VSCode Folder\Compiladores\Compiler Project\target/generated-sources/cup/com/github/josue2oliveira/ele/parser/Parser.java" value="public class Parser" token="public class parser" />
+    <replace file="C:\Users\gabri\Documents\VSCode Folder\Compiladores\Compiler Project\target/generated-sources/cup/com/github/josue2oliveira/ele/parser/Parser.java" value="public Parser(" token="public parser(" />
+    <replace file="C:\Users\gabri\Documents\VSCode Folder\Compiladores\Compiler Project\target/generated-sources/cup/com/github/josue2oliveira/ele/parser/Parser.java" value="class CUP$Parser$actions" token="class CUP$parser$actions" />
+    <replace file="C:\Users\gabri\Documents\VSCode Folder\Compiladores\Compiler Project\target/generated-sources/cup/com/github/josue2oliveira/ele/parser/Parser.java" value="private final Parser parser;" token="private final parser parser;" />
+    <replace file="C:\Users\gabri\Documents\VSCode Folder\Compiladores\Compiler Project\target/generated-sources/cup/com/github/josue2oliveira/ele/parser/Parser.java" value="CUP$Parser$actions(Parser parser)" token="CUP$parser$actions(parser parser)" />
+    <replace file="C:\Users\gabri\Documents\VSCode Folder\Compiladores\Compiler Project\target/generated-sources/cup/com/github/josue2oliveira/ele/parser/Parser.java" value="protected CUP$Parser$actions action_obj;" token="protected CUP$parser$actions action_obj;" />
+    <replace file="C:\Users\gabri\Documents\VSCode Folder\Compiladores\Compiler Project\target/generated-sources/cup/com/github/josue2oliveira/ele/parser/Parser.java" value="action_obj = new CUP$Parser$actions(this);" token="action_obj = new CUP$parser$actions(this);" />
+  </target>
+</project>
